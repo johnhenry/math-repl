@@ -2,7 +2,7 @@
 
 A zero-install browser REPL for [@johnhenry/math](https://github.com/johnhenry/math) -- parse, evaluate, differentiate, simplify, and solve symbolic expressions. Everything runs locally in the browser; nothing is sent anywhere.
 
-Built for [johnhenry/math#18](https://github.com/johnhenry/math/issues/18): the "try it in 5 seconds" minimal end of the family's playground spectrum ([mallory](https://github.com/johnhenry/mallory) is the rich, full reactive-graphing-calculator end).
+Built for [johnhenry/math#18](https://github.com/johnhenry/math/issues/18): the "try it in 5 seconds" minimal end of the family's playground spectrum ([graphculator](https://github.com/johnhenry/graphculator) is the rich, full reactive-graphing-calculator end).
 
 ## Features
 
